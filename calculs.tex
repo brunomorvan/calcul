@@ -1,0 +1,590 @@
+\documentclass[12pt]{article}
+\usepackage[left=1cm,right=1cm,top=1cm,bottom=1.5cm]{geometry}
+\usepackage[french]{babel}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathrsfs}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{fontawesome5} % Pour des icônes modernes
+\usepackage{mdframed} % Pour un cadre mieux géré
+\usepackage{tcolorbox}
+\tcbuselibrary{vignette}
+\usepackage{xcolor}
+\usepackage{framed}
+\usepackage{tikz}[remember picture,overlay]
+\usepackage{titlesec} % Ajout du package titlesec
+\usepackage{fourier}
+
+
+% Couleurs personnalisées
+\definecolor{titlecolor}{RGB}{46, 116, 181} % Bleu pour le titre
+\definecolor{boxcolor1}{RGB}{230, 240, 250} % Bleu clair pour les cadres
+\definecolor{boxcolor2}{RGB}{250, 230, 230} % Rouge clair pour les cadres
+\definecolor{bleu}{RGB}{30, 136, 229}
+\definecolor{bleuclair}{RGB}{207, 216, 220}
+\definecolor{violet}{RGB}{103, 58, 183}
+\definecolor{sectioncolor}{RGB}{181, 46, 46} % Rouge pour les sections
+\definecolor{subsectioncolor}{RGB}{46, 46, 181} % Bleu pour les sous-sections
+
+% Style des sections
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{sectioncolor}} % Format du titre
+  {\thesection} % Numéro de section
+  {1em} % Espace entre le numéro et le titre
+  {} % Code avant le titre
+
+% Style des tcolorbox
+% Style des tcolorbox
+\newtcolorbox{exbox}[2][]{
+  colback=boxcolor1,
+  colframe=violet!60!black,
+  fonttitle=\bfseries,
+  colbacktitle=subsectioncolor,
+  enhanced,
+  attach boxed title to top right={xshift=-4mm, yshift=-3mm},
+  title={#2},
+  #1
+}
+
+% \newtcolorbox{repbox}{
+%   colback=bleuclair!30,
+%   colframe=violet!70,
+%   arc=4pt,
+%   boxrule=1pt,
+%   fonttitle=\bfseries,
+%   title=Réponse,
+%   breakable
+% }
+
+
+\title{\color{titlecolor}\textbf{Séance calculs}}
+
+\author{J-Paul Bonnet}
+\date{Août 2025}
+
+\begin{document}
+
+\section{Déroulé de la séance}
+
+\begin{enumerate}
+    \item Effectuer la course aux nombres de Mars 2024 (10 minutes) ;
+    \item Correction ; chacun conserve son score pour lui-même (10 minnutes) ;
+    \item Constitution d'équipes de quatre élèves :
+    \begin{enumerate}
+        \item chaque élève a un calcul différent à réaliser ;
+        \item les élèves concatènent leurs résultats ;
+        \item on effectue le critère d'autovalidation ;
+        \item si le résultat est correct, le groupe obtient le mot solution ;
+        \item si le résultat est faux, ils reprennent leurs calculs. Si une équipe 
+        termine avant les autres, elle se scinde pour aider les autres groupes.
+    \end{enumerate}
+    \item Les élèves mettent leurs mots en commun pour déterminer la phrase secrète ;
+    \item On effectue une seconde course aux nombres (Mars 2023) pour vérifier une 
+    progression (on l'espère).
+\end{enumerate}
+
+\section{Les calculs a effectuer par les équipes}
+
+\subsection*{Équipe 1}
+
+\begin{exbox}{Challenge 1}
+    Pour $x>1$, on définit $f(x)=\frac{1}{\sqrt{x^2-1}}$.
+
+    Calculer $f''(\sqrt{2})$.
+\end{exbox}
+
+%Réponse 5
+
+\begin{exbox}{Challenge 2}
+    \begin{enumerate}
+        \item Résoudre en fonction de $t\in \mathbb{R}$ 
+        \[ \begin{cases}
+            3x+y &= t \\
+            5x+2y &= 2(t-1)
+        \end{cases}\]
+        \item En posant $(x_0,y_0)$ le couple solution du 
+        système précédent, pour quelle valeur de $t$ le 
+        polynôme $X^2-x_0X+y_0$ admet-il une racine double ?
+    \end{enumerate}
+\end{exbox}
+
+%Réponse t=7
+
+\begin{exbox}{Challenge 3}
+    Trouver le plus grand nombre entier positif divisant à la fois $a$ et $b$ où
+    \[a=1\ 111\ 111\ 111 \text{ et } b=111\ 111\]
+\end{exbox}
+
+%Réponse 11
+
+\begin{exbox}{Vérification}
+    \begin{enumerate}
+        \item Concaténer les nombres obtenus lors des challenges. Le nombre le plus 
+        à gauche est celui du challenge 3, celui du milieu est celui du 
+        challenge 2 et celui de droite du challenge 1. Ce nombre est noté $m$ 
+        (\textit{mot clef}).
+        \item Calculer le reste $r$ de la division euclidienne de $m$ par $97$. 
+        \item Votre clef vaut alors $97-r$. Si votre clef est différente de $86$, 
+        vous avez une erreur.
+    \end{enumerate}
+\end{exbox}
+
+%Réponse 1175
+
+\subsection*{Équipe 2}
+
+\begin{exbox}{Challenge 1}
+    Pour $x>1$, on définit $f(x)=\ln\left(\sqrt{\frac{x+1}{x-1}}\right)$.
+
+    Calculer $\frac{f''(\sqrt{2})}{\sqrt{2}}$.
+\end{exbox}
+
+%Réponse 2
+
+\begin{exbox}{Challenge 2}
+   \begin{enumerate}
+        \item Résoudre en fonction de $t\in \mathbb{R}$ 
+        \[ \begin{cases}
+            2x-y &= t+1 \\
+            -3x+2y &= -(t+2)
+        \end{cases}\]
+        \item En posant $(x_0,y_0)$ le couple solution du 
+        système précédent, pour quelle valeur de $t$ le 
+        polynôme $X^2-x_0X+y_0$ admet-il une racine double ?
+    \end{enumerate} 
+\end{exbox}
+
+%Réponse t=2
+
+\begin{exbox}{Challenge 3}
+   Trouver le plus grand nombre entier positif divisant à la fois $a$ et $b$ où
+    \[a=555\ 555\ 555 \text{ et } b=555\ 555\] 
+\end{exbox}
+
+%Réponse 555
+
+\begin{exbox}{Vérification}
+    \begin{enumerate}
+        \item Concaténer les nombres obtenus lors des challenges. Le nombre le plus 
+        à gauche est celui du challenge 3, celui du milieu est celui du 
+        challenge 2 et celui de droite du challenge 1. Ce nombre est noté $m$ 
+        (\textit{mot clef}).
+        \item Calculer le reste $r$ de la division euclidienne de $m$ par $97$. 
+        \item Votre clef vaut alors $97-r$. Si votre clef est différente de $59$, 
+        vous avez une erreur.
+    \end{enumerate}
+\end{exbox}
+
+%Réponse 55522
+
+\subsection*{Équipe 3}
+
+\begin{exbox}{Challenge 1}
+    Pour $x>1$, on définit $f(x)=x^2-\ln(x+1)$.
+
+    Calculer $f''(\sqrt{2})+2\sqrt{2}$.
+\end{exbox}
+
+%Réponse 5
+
+\begin{exbox}{Challenge 2}
+    \begin{enumerate}
+        \item Résoudre en fonction de $t\in \mathbb{R}$ 
+        \[ \begin{cases}
+            2x-y &= t+1 \\
+            -5x+3y &= -(2t+3)
+        \end{cases}\]
+        \item En posant $(x_0,y_0)$ le couple solution du 
+        système précédent, pour quelle valeur de $t$ le 
+        polynôme $X^2-x_0X+y_0$ admet-il une racine double ?
+    \end{enumerate}
+\end{exbox}
+
+%Réponse t=2
+
+\begin{exbox}{Challenge 3}
+    Trouver le plus grand nombre entier positif divisant à la fois $a$ et $b$ où
+    \[a=2\ 222\ 222\ 222 \text{ et } b=222\ 222\]
+\end{exbox} 
+
+%Réponse 22
+
+\begin{exbox}{Vérification}
+    \begin{enumerate}
+        \item Concaténer les nombres obtenus lors des challenges. Le nombre le plus 
+        à gauche est celui du challenge 3, celui du milieu est celui du 
+        challenge 2 et celui de droite du challenge 1. Ce nombre est noté $m$ 
+        (\textit{mot clef}).
+        \item Calculer le reste $r$ de la division euclidienne de $m$ par $97$. 
+        \item Votre clef vaut alors $97-r$. Si votre clef est différente de $6$, 
+        vous avez une erreur.
+    \end{enumerate}
+\end{exbox}
+
+%Réponse 2225
+
+\subsection*{Équipe 4}
+
+\begin{exbox}{Challenge 1}
+    Pour $x>-1$, on définit $f(x)=\frac{x}{x+1}+x-2\ln(x+1)$.
+
+    Calculer $27\times f''(2)$.
+\end{exbox}
+
+%Réponse = 4
+
+\begin{exbox}{Challenge 2}
+    \begin{enumerate}
+        \item Résoudre en fonction de $t\in \mathbb{R}$ 
+        \[ \begin{cases}
+            5x+3y &= 3t-8 \\
+            3x+2y &= 2t-6
+        \end{cases}\]
+        \item En posant $(x_0,y_0)$ le couple solution du 
+        système précédent, pour quelle valeur de $t$ le 
+        polynôme $X^2-x_0X+y_0$ admet-il une racine double ?
+    \end{enumerate}
+\end{exbox}
+
+%Réponse t=7
+
+\begin{exbox}{Challenge 3}
+   Trouver le plus grand nombre entier positif divisant à la fois $a$ et $b$ où
+    \[a=444\ 444\ 444 \text{ et } b=444\ 444\] 
+\end{exbox}
+
+%Réponse 444
+
+\begin{exbox}{Vérification}
+    \begin{enumerate}
+        \item Concaténer les nombres obtenus lors des challenges. Le nombre le plus 
+        à gauche est celui du challenge 3, celui du milieu est celui du 
+        challenge 2 et celui de droite du challenge 1. Ce nombre est noté $m$ 
+        (\textit{mot clef}).
+        \item Calculer le reste $r$ de la division euclidienne de $m$ par $97$. 
+        \item Votre clef vaut alors $97-r$. Si votre clef est différente de $49$, 
+        vous avez une erreur.
+    \end{enumerate}
+\end{exbox}
+%reponse 44474
+
+\subsection*{Équipe 5}
+
+\begin{exbox}{Challenge 1}
+    Pour $x\in ]-1\,;1[$, on définit $f(x)=\ln(2-x-x^2)$.
+
+    Calculer $-4\times f''(0)$.
+\end{exbox}
+
+%Réponse 5
+
+\begin{exbox}{Challenge 2}
+   \begin{enumerate}
+        \item Résoudre en fonction de $t\in \mathbb{R}$ 
+        \[ \begin{cases}
+            2x+y &= t-2 \\
+            3x+2y &= 2(t-3)
+        \end{cases}\]
+        \item En posant $(x_0,y_0)$ le couple solution du 
+        système précédent, pour quelle valeur de $t$ le 
+        polynôme $X^2-x_0X+y_0$ admet-il une racine double ?
+    \end{enumerate} 
+\end{exbox}
+
+%Réponse t=2
+
+\begin{exbox}{Challenge 3}
+    Trouver le plus grand nombre entier positif divisant à la fois $a$ et $b$ où
+    \[a=3\ 333\ 333\ 333 \text{ et } b=333\ 333\]
+\end{exbox}
+
+%Réponse 33
+
+\begin{exbox}{Vérification}
+    \begin{enumerate}
+        \item Concaténer les nombres obtenus lors des challenges. Le nombre le plus 
+        à gauche est celui du challenge 3, celui du milieu est celui du 
+        challenge 2 et celui de droite du challenge 1. Ce nombre est noté $m$ 
+        (\textit{mot clef}).
+        \item Calculer le reste $r$ de la division euclidienne de $m$ par $97$. 
+        \item Votre clef vaut alors $97-r$. Si votre clef est différente de $70$, 
+        vous avez une erreur.
+    \end{enumerate}
+\end{exbox}
+%reponse 3325
+
+
+\subsection*{Équipe 6}
+
+\begin{exbox}{Challenge 1}
+    Pour $x\in ]1\,; +\infty[$, on définit $f(x)=\frac{1+x}{1-x}$.
+
+    Calculer $-f''(2)$.
+\end{exbox}
+
+%Réponse 4
+
+\begin{exbox}{Challenge 2}
+    \begin{enumerate}
+        \item Résoudre en fonction de $t\in \mathbb{R}$ 
+        \[ \begin{cases}
+            2x-3y &= -3t+22 \\
+            -3x+5y &= 5t-36
+        \end{cases}\]
+        \item En posant $(x_0,y_0)$ le couple solution du 
+        système précédent, pour quelle valeur de $t$ le 
+        polynôme $X^2-x_0X+y_0$ admet-il une racine double ?
+    \end{enumerate}
+\end{exbox}
+
+%Réponse t=7
+
+\begin{exbox}{Challenge 3}
+    Trouver le plus grand nombre entier positif divisant à la fois $a$ et $b$ où
+    \[a=333\ 333\ 333 \text{ et } b=333\ 333\]
+\end{exbox}
+
+%Réponse 333
+
+\begin{exbox}{Vérification}
+    \begin{enumerate}
+        \item Concaténer les nombres obtenus lors des challenges. Le nombre le plus 
+        à gauche est celui du challenge 3, celui du milieu est celui du 
+        challenge 2 et celui de droite du challenge 1. Ce nombre est noté $m$ 
+        (\textit{mot clef}).
+        \item Calculer le reste $r$ de la division euclidienne de $m$ par $97$. 
+        \item Votre clef vaut alors $97-r$. Si votre clef est différente de $91$, 
+        vous avez une erreur.
+    \end{enumerate}
+\end{exbox}
+%Réponse 33374
+
+\subsection*{Équipe 7}
+
+\begin{exbox}{Challenge 1}
+    Pour $x\in ]-3\,;3[$, on définit $f(x)=\frac{1}{\sqrt{9-x^2}}$.
+    
+    Calculer $f''(2\sqrt{2})$.
+\end{exbox}
+
+%Réponse 25
+
+\begin{exbox}{Challenge 2}
+    \begin{enumerate}
+        \item Résoudre en fonction de $t\in \mathbb{R}$ 
+        \[ \begin{cases}
+            2x-3y &= -(t-3) \\
+            -3x+5y &= 2t-5
+        \end{cases}\]
+        \item En posant $(x_0,y_0)$ le couple solution du 
+        système précédent, pour quelle valeur de $t$ le 
+        polynôme $X^2-x_0X+y_0$ admet-il une racine double ?
+    \end{enumerate}
+\end{exbox}
+
+%Réponse t=2
+
+\begin{exbox}{Challenge 3}
+    Trouver le plus grand nombre entier positif divisant à la fois $a$ et $b$ où
+    \[a=4\ 444\ 444\ 444 \text{ et } b=444\ 444\]
+\end{exbox}
+
+%Réponse 44
+
+\begin{exbox}{Vérification}
+    \begin{enumerate}
+        \item Concaténer les nombres obtenus lors des challenges. Le nombre le plus 
+        à gauche est celui du challenge 3, celui du milieu est celui du 
+        challenge 2 et celui de droite du challenge 1. Ce nombre est noté $m$ 
+        (\textit{mot clef}).
+        \item Calculer le reste $r$ de la division euclidienne de $m$ par $97$. 
+        \item Votre clef vaut alors $97-r$. Si votre clef est différente de $5$, 
+        vous avez une erreur.
+    \end{enumerate}
+\end{exbox}
+
+%Réponse 44227
+
+\subsection*{Équipe 8}
+
+\begin{exbox}{Challenge 1}
+    Pour $x\in \mathbb{R}$, on définit $f(x)=(2-x)\mathrm{e}^{x^2+x}$.
+    
+    Calculer $f''(0)$.
+\end{exbox}
+
+%Réponse 4
+
+\begin{exbox}{Challenge 2}
+    \begin{enumerate}
+        \item Résoudre en fonction de $t\in \mathbb{R}$ 
+        \[ \begin{cases}
+            5x+3y &= 8t-3 \\
+            3x+2y &= 5t-2
+        \end{cases}\]
+        \item En posant $(x_0,y_0)$ le couple solution du 
+        système précédent, pour quelle valeur de $t$ le 
+        polynôme $X^2-x_0X+y_0$ admet-il une racine double ?
+    \end{enumerate}
+\end{exbox}
+
+%Réponse t=2
+
+\begin{exbox}{Challenge 3}
+     Trouver le plus grand nombre entier positif divisant à la fois $a$ et $b$ où
+    \[a=222\ 222\ 222 \text{ et } b=222\ 222\]
+\end{exbox}
+
+%Réponse 222
+
+\begin{exbox}{Vérification}
+    \begin{enumerate}
+        \item Concaténer les nombres obtenus lors des challenges. Le nombre le plus 
+        à gauche est celui du challenge 3, celui du milieu est celui du 
+        challenge 2 et celui de droite du challenge 1. Ce nombre est noté $m$ 
+        (\textit{mot clef}).
+        \item Calculer le reste $r$ de la division euclidienne de $m$ par $97$. 
+        \item Votre clef vaut alors $97-r$. Si votre clef est différente de $86$, 
+        vous avez une erreur.
+    \end{enumerate}
+\end{exbox}
+
+%Réponse 22224
+
+\subsection*{Équipe 9}
+
+\begin{exbox}{Challenge 1}
+    Pour $x\in \mathbb{R}$, on définit $f(x)=x\mathrm{e}^{2x^3-4x}$.
+    
+    Calculer $(8\sqrt{2}-5)f''(\sqrt{2})/8$.
+\end{exbox}
+
+%Réponse 103
+
+\begin{exbox}{Challenge 2}
+    \begin{enumerate}
+        \item Résoudre en fonction de $t\in \mathbb{R}$ 
+        \[ \begin{cases}
+            2x-y &= 10-t \\
+            -5x+3y &= 3t-28
+        \end{cases}\]
+        \item En posant $(x_0,y_0)$ le couple solution du 
+        système précédent, pour quelle valeur de $t$ le 
+        polynôme $X^2-x_0X+y_0$ admet-il une racine double ?
+    \end{enumerate}
+\end{exbox}    
+
+%Réponse t=7
+
+\begin{exbox}{Challenge 3}
+    Trouver le plus grand nombre entier positif divisant à la fois $a$ et $b$ où
+    \[a=5\ 555\ 555\ 555 \text{ et } b=555\ 555\]
+\end{exbox}
+
+%Réponse 55
+
+\begin{exbox}{Vérification}
+    \begin{enumerate}
+        \item Concaténer les nombres obtenus lors des challenges. Le nombre le plus 
+        à gauche est celui du challenge 3, celui du milieu est celui du 
+        challenge 2 et celui de droite du challenge 1. Ce nombre est noté $m$ 
+        (\textit{mot clef}).
+        \item Calculer le reste $r$ de la division euclidienne de $m$ par $97$. 
+        \item Votre clef vaut alors $97-r$. Si votre clef est différente de $47(??)$, 
+        vous avez une erreur.
+    \end{enumerate}
+\end{exbox}
+
+%Réponse 557103 ??  103 = 11.6672941371915 - 18.6676706195064*sqrt(2)
+
+\subsection*{Équipe 10}
+
+\begin{exbox}{Challenge 1}
+    Pour $x\in ]1\,;+\infty[$, on définit $f(x)=\ln\left(\ln(x)\right)$.
+    
+    Calculer $(-\mathrm{e}^2)f''(\mathrm{e})$.
+\end{exbox}
+
+%Réponse 2
+
+\begin{exbox}{Challenge 2}
+   \begin{enumerate}
+        \item Résoudre en fonction de $t\in \mathbb{R}$ 
+        \[ \begin{cases}
+            3x+y &= 4t-1 \\
+            5x+2y &= 7t-2
+        \end{cases}\]
+        \item En posant $(x_0,y_0)$ le couple solution du 
+        système précédent, pour quelle valeur de $t$ le 
+        polynôme $X^2-x_0X+y_0$ admet-il une racine double ?
+    \end{enumerate} 
+\end{exbox}
+
+%Réponse t=2
+
+\begin{exbox}{Challenge 3}
+    Trouver le plus grand nombre entier positif divisant à la fois $a$ et $b$ où
+    \[a=111\ 111\ 111 \text{ et } b=111\ 111\]
+\end{exbox}
+
+%Réponse 111
+
+\begin{exbox}{Vérification}
+    \begin{enumerate}
+        \item Concaténer les nombres obtenus lors des challenges. Le nombre le plus 
+        à gauche est celui du challenge 3, celui du milieu est celui du 
+        challenge 2 et celui de droite du challenge 1. Ce nombre est noté $m$ 
+        (\textit{mot clef}).
+        \item Calculer le reste $r$ de la division euclidienne de $m$ par $97$. 
+        \item Votre clef vaut alors $97-r$. Si votre clef est différente de $33$, 
+        vous avez une erreur.
+    \end{enumerate}
+\end{exbox}
+
+%Réponse 11122
+
+\section{La phrase de victoire}
+
+Mettez vos mots clefs en commun et reconstituez la phrase magique.\\
+
+%(\underline{À compléter} : il faut recalculer un mot et ajouter une 
+%vingtaine de mots leurres. Je pense que vous avez saisis le concept. )
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+1175 & 2225 & 3325 & 11122 & 15905 \\
+\hline
+toujours & vaillants & de & concours & site \\
+\hline
+\hline
+16415 & 19694 & 22224 & 23432 & 27383 \\
+\hline
+hacher & jugés & victorieux & vanner & amateurisme \\
+\hline
+\hline
+30257 & 30441 & 30719 & 31226 & 33134 \\
+\hline
+mobilisé & lasse & déterrer & gan & Dakota \\
+\hline
+\hline
+33374 & 35923 & 36425 & 44227 & 44474 \\
+\hline
+Wallon & abréviation & vilaine & seront & élèves \\
+\hline
+\hline
+45856 & 51930 & 53722 & 55522 & 55728 \\
+\hline
+utiles & sentier & retenue & les & des \\
+\hline
+\hline
+56643 & 86908 & 91438 & 93395 & 94642 \\
+\hline
+flagorner & postal & économiquement & Walesa & lésion \\
+\hline
+\end{tabular}
+\end{center}
+
+
+\end{document}
